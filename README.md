@@ -1,8 +1,10 @@
 # MythForge
 
+> **Powered by Xiaomi MiMo V2.5** — Text-Based RPG
+
 Text-based RPG with procedural story generation. Explore a fantasy world where quests, NPCs, and environments adapt to your choices.
 
-![Adventure](https://opengraph.githubassets.com/1/ferah1223/mythforge)
+![Adventure](public/ss-adventure.png)
 
 ## Features
 
@@ -32,7 +34,14 @@ Text-based RPG with procedural story generation. Explore a fantasy world where q
 | Combat Master | Dice-based tactical combat |
 | World Builder | Procedural location generation |
 | Inventory | Items, equipment, and character stats |
-| Dice Oracle | Random event and outcome generation |
+
+## Screenshots
+
+![Adventure](public/ss-adventure.png)
+
+![World Map](public/ss-world.png)
+
+![Lore Journal](public/ss-lore.png)
 
 ## Getting Started
 
@@ -45,16 +54,6 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) to start your adventure.
 
-## Pages
-
-| Page | Description |
-|------|-------------|
-| Adventure | Main game interface with story and choices |
-| Character | Character stats, inventory, and skills |
-| Quests | Active and completed quests |
-| World Map | Explore locations |
-| Journal | Story log and lore entries |
-
 ---
 
-Built for Xiaomi MiMo 100T Challenge
+**Powered by Xiaomi MiMo V2.5**
