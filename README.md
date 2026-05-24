@@ -2,6 +2,8 @@
 
 > **Powered by Xiaomi MiMo V2.5** — AI Dungeon Master for Text-Based RPG
 
+![MythForge Adventure](public/ss-adventure.png)
+
 ![MythForge](https://img.shields.io/badge/MythForge-AI%20Dungeon%20Master-d4af37?style=for-the-badge&logo=gamepad)
 ![MiMo](https://img.shields.io/badge/Powered%20by-Xiaomi%20MiMo%20V2.5-orange?style=for-the-badge)
 ![Agents](https://img.shields.io/badge/Agents-8%20Active-9b59b6?style=for-the-badge)
